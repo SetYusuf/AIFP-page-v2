@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-milk: #FAF8F1;
+  --color-sprout: #2E9E44;
+  --color-sprout-deep: #1F7A33;
+  --color-sprout-bright: #3FC95A;
+  --color-husk: #E4EFE3;
+
+  --font-display: 'Archivo', sans-serif;
+  --font-body: 'IBM Plex Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'IBM Plex Sans', sans-serif;
+  background-color: #FAF8F1;
+  color: #2E9E44;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F1;
+}
+::-webkit-scrollbar-thumb {
+  background: #E4EFE3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2E9E44;
+}
+
+/* Stitch line pattern */
+.stitch-line {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #E4EFE3 0,
+    #E4EFE3 8px,
+    transparent 8px,
+    transparent 16px
+  );
+  background-size: 100% 2px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Custom font weight utilities */
+.font-800 {
+  font-weight: 800;
+}
+.font-900 {
+  font-weight: 900;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
